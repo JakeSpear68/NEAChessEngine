@@ -1,0 +1,21 @@
+﻿<UserControl x:Class="NEA__Chess_Project.KingUC"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:NEA__Chess_Project"
+             mc:Ignorable="d" 
+             d:DesignHeight="800" d:DesignWidth="400">
+    <Grid>
+        <StackPanel>
+            <Image Source="/Resources/Images/King Moves.png" Margin="0,100,0,0"/>
+            <WrapPanel>
+                <TextBlock FontSize="20" Text="The King is the most important piece that"/>
+                <TextBlock FontSize="20" Text="determines the fate of the game. The game"/>
+                <TextBlock FontSize="20" Text="ends in check-mate if the king cannot be"/>
+                <TextBlock FontSize="20" Text="saved from the enemy. The King can move"/>
+                <TextBlock FontSize="20" Text="one square in any direction and can castle."/>
+            </WrapPanel>
+        </StackPanel>
+    </Grid>
+</UserControl>

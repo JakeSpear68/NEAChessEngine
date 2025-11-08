@@ -1,0 +1,73 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <RootNamespace>NEA__Chess_Project</RootNamespace>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Resources\Images\Back Arrow.JPG" />
+    <None Remove="Resources\Images\Back Arrow.png" />
+    <None Remove="Resources\Images\Bishop Moves.png" />
+    <None Remove="Resources\Images\Chess_Background.png" />
+    <None Remove="Resources\Images\Forward Arrow.JPG" />
+    <None Remove="Resources\Images\Forward_Arrow.tif" />
+    <None Remove="Resources\Images\King Moves.png" />
+    <None Remove="Resources\Images\Knight Moves.png" />
+    <None Remove="Resources\Images\Logo\Chess_Text.png" />
+    <None Remove="Resources\Images\Logo\Chess_Text_Scaled.png" />
+    <None Remove="Resources\Images\Logo\Knight Logo.png" />
+    <None Remove="Resources\Images\Logo\Knight_Logo.png" />
+    <None Remove="Resources\Images\Pawn Moves.png" />
+    <None Remove="Resources\Images\Queen Moves.png" />
+    <None Remove="Resources\Images\Rook Moves.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="bin\Debug\net6.0-windows\Chess_Pieces\Black_Bishop.png" />
+    <Content Include="bin\Debug\net6.0-windows\Chess_Pieces\Black_King.png" />
+    <Content Include="bin\Debug\net6.0-windows\Chess_Pieces\Black_Knight.png" />
+    <Content Include="bin\Debug\net6.0-windows\Chess_Pieces\Black_Pawn.png" />
+    <Content Include="bin\Debug\net6.0-windows\Chess_Pieces\Black_Queen.png" />
+    <Content Include="bin\Debug\net6.0-windows\Chess_Pieces\Black_Rook.png" />
+    <Content Include="bin\Debug\net6.0-windows\Chess_Pieces\Chess Pieces.png" />
+    <Content Include="bin\Debug\net6.0-windows\Chess_Pieces\White_Bishop.png" />
+    <Content Include="bin\Debug\net6.0-windows\Chess_Pieces\White_King.png" />
+    <Content Include="bin\Debug\net6.0-windows\Chess_Pieces\White_Knight.png" />
+    <Content Include="bin\Debug\net6.0-windows\Chess_Pieces\White_Pawn.png" />
+    <Content Include="bin\Debug\net6.0-windows\Chess_Pieces\White_Queen.png" />
+    <Content Include="bin\Debug\net6.0-windows\Chess_Pieces\White_Rook.png" />
+    <Content Include="bin\Debug\net6.0-windows\NEA- Chess Project.deps.json" />
+    <Content Include="bin\Debug\net6.0-windows\NEA- Chess Project.runtimeconfig.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Resources\Images\Back Arrow.JPG" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="bin\Debug\net6.0-windows\NEA- Chess Project.dll" />
+    <None Include="bin\Debug\net6.0-windows\NEA- Chess Project.exe" />
+    <None Include="bin\Debug\net6.0-windows\NEA- Chess Project.pdb" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Resources\Images\Back Arrow.png" />
+    <Resource Include="Resources\Images\Bishop Moves.png" />
+    <Resource Include="Resources\Images\Chess_Background.png" />
+    <Resource Include="Resources\Images\Forward_Arrow.tif" />
+    <Resource Include="Resources\Images\King Moves.png" />
+    <Resource Include="Resources\Images\Knight Moves.png" />
+    <Resource Include="Resources\Images\Logo\Chess_Text.png" />
+    <Resource Include="Resources\Images\Logo\Chess_Text_Scaled.png" />
+    <Resource Include="Resources\Images\Logo\Knight Logo.png" />
+    <Resource Include="Resources\Images\Logo\Knight_Logo.png" />
+    <Resource Include="Resources\Images\Pawn Moves.png" />
+    <Resource Include="Resources\Images\Queen Moves.png" />
+    <Resource Include="Resources\Images\Rook Moves.png" />
+  </ItemGroup>
+
+</Project>

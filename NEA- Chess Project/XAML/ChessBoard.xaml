@@ -1,0 +1,29 @@
+﻿<Window x:Class="NEA__Chess_Project.ChessBoard"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:NEA__Chess_Project"
+        mc:Ignorable="d"
+        Title="Chess Board" ContentRendered="Window_ContentRendered" Height="900" Width="900" WindowStartupLocation="CenterScreen" ResizeMode="NoResize" WindowStyle="None">
+    <Grid>
+        <Border BorderThickness="50" BorderBrush="{StaticResource BoardOutline}">
+            <DockPanel>
+                <ToolBarTray DockPanel.Dock="Top">
+                    <ToolBar>
+                        <Button Name="New" Content="New Game" Click="New_Click"/>
+                        <Separator/>
+                        <Button Name="Menu" Content="Main Menu" Click="Menu_Click"/>
+                        <Separator/>
+                        <Button Name="Exit" Content="Exit" Click="Exit_Click"/>
+                        <Separator/>
+                        <StackPanel VerticalAlignment="Center">
+                            <CheckBox MaxHeight="30" Name="MoveVisibility" Checked="MoveVisibility_CheckedChanged" Unchecked="MoveVisibility_CheckedChanged">Legal Move Visibility</CheckBox>
+                        </StackPanel>
+                    </ToolBar>
+                </ToolBarTray>
+                <Canvas x:Name="board" MouseLeftButtonDown="Board_MouseLeftButtonDown"/>
+            </DockPanel>
+        </Border>
+    </Grid>
+</Window>

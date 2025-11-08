@@ -1,0 +1,19 @@
+﻿<UserControl x:Class="NEA__Chess_Project.BishopUC"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:NEA__Chess_Project"
+             mc:Ignorable="d" 
+             d:DesignHeight="800" d:DesignWidth="400">
+    <Grid>
+        <StackPanel>
+            <Image Source="/Resources/Images/Bishop Moves.png" Margin="0,100,0,0"/>
+            <WrapPanel>
+                <TextBlock FontSize="20" Text="Bishops move diagonally and can move"/>
+                <TextBlock FontSize="20" Text="as many squares as they wish. A Bishop will"/>
+                <TextBlock FontSize="20" Text="always remain on the same square colour."/>
+            </WrapPanel>
+        </StackPanel>
+    </Grid>
+</UserControl>

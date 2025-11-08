@@ -1,0 +1,19 @@
+﻿<Window x:Class="NEA__Chess_Project.XAML.PromotionKnook"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:NEA__Chess_Project.XAML"
+        mc:Ignorable="d"
+        Title="Choose Promotion" Height="300" Width="300" WindowStartupLocation="CenterScreen" ResizeMode="NoResize" WindowStyle="None">
+    <Border BorderThickness="20" BorderBrush="{StaticResource BoardOutline}">
+        <Grid>
+            <StackPanel>
+                <Button Click="Knook_Click" Margin="20,35,20,15" Height="25" Width="150" Name ="Knook" Content="Knook"/>
+                <Button Click="Bishop_Click" Margin="15" Height="25" Width="150" Name="Bishop" Content="Bishop"/>
+                <Button Click="Rook_Click" Margin="15" Height="25" Width="150" Name="Rook" Content="Rook"/>
+                <Button Click="Queen_Click" Margin="15" Height="25" Width="150" Name="Queen" Content="Queen"/>
+            </StackPanel>
+        </Grid>
+    </Border>
+</Window>
